@@ -367,6 +367,9 @@ def catalogo_traduzido(pt, idioma, i18n, dicionario):
     doc = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, doc, count=1)
     doc = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="%s">' % url, doc, count=1)
     doc = doc.replace('href="/viagens/"', 'href="/%sviagens/"' % cfg['pasta']).replace('href="/"', 'href="/%s"' % cfg['pasta'])
+    doc = doc.replace('href="/agencias.html"', 'href="/%sagencias.html"' % cfg['pasta'])
+    doc = doc.replace('href="/assessoria.html"', 'href="/%sassessoria.html"' % cfg['pasta'])
+    doc = doc.replace('href="/#como-funciona"', 'href="/%s#como-funciona"' % cfg['pasta'])
     return doc, faltando
 
 

@@ -169,9 +169,38 @@ def ck_idioma(pgs, erro, aviso):
             erro('idioma', '%s: lang="%s", esperado "%s"' % (rel, m.group(1), esperado))
 
 
+PASTAS_IDIOMA = ('en', 'es', 'fr', 'it')
+
+
+def ck_idioma_links(pgs, erro, aviso):
+    """Pagina de idioma nao devolve o visitante para o portugues quando a versao
+    traduzida existe. O que ainda nao tem traducao (blog, excursoes, lua de mel,
+    busca) passa, porque nao ha para onde apontar."""
+    for rel in pgs:
+        pasta = rel.split('/')[0]
+        if pasta not in PASTAS_IDIOMA:
+            continue
+        html = re.sub(r'(?is)<(script|style)[^>]*>.*?</\1>', ' ', ler(rel))
+        # o seletor de idioma aponta para os outros idiomas de proposito
+        html = re.sub(r'(?is)<ul class="langsel-menu">.*?</ul>', ' ', html)
+        html = re.sub(r'(?is)<div class="mobile-lang">.*?</div>', ' ', html)
+        for href in sorted(set(re.findall(r'(?i)href="(/[^"]*)"', html))):
+            partes = href.split('/')
+            if len(partes) > 1 and partes[1] in PASTAS_IDIOMA:
+                continue
+            if re.search(r'(?i)\.(css|js|png|jpe?g|svg|webp|ico|xml|txt|pdf|json)$', href):
+                continue
+            alvo = href.split('#')[0].split('?')[0].lstrip('/')
+            if alvo == '' or alvo.endswith('/'):
+                alvo += 'index.html'
+            if os.path.exists(os.path.join(ROOT, pasta, alvo)):
+                erro('idioma-links', '%s: %s existe em /%s/ e nao foi apontado para la' % (rel, href, pasta))
+
+
 BLOCOS = {
     'links': ck_links, 'emoji': ck_emoji, 'travessao': ck_travessao,
     'noindex': ck_noindex, 'sitemap': ck_sitemap, 'meta': ck_meta, 'idioma': ck_idioma,
+    'idioma-links': ck_idioma_links,
 }
 
 

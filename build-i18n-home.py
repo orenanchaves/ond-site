@@ -93,6 +93,12 @@ def main():
         doc = re.sub(r'\s*<a href="/blog\.html" onclick="closeMenu\(\)">[^<]*</a>', '', doc, count=1)
         doc = absolutiza(doc)
         doc = re.sub(r'href="/viagens/(?!quando-viajar/)', 'href="/%s/viagens/' % code, doc)
+        # o que ja existe traduzido aponta para a versao do idioma, senao o menu
+        # devolve o visitante para o portugues no primeiro clique
+        doc = doc.replace('href="/agencias.html"', 'href="/%s/agencias.html"' % code)
+        doc = doc.replace('href="/assessoria.html"', 'href="/%s/assessoria.html"' % code)
+        doc = doc.replace('href="/#como-funciona"', 'href="/%s/#como-funciona"' % code)
+        doc = re.sub(r'<a href="/" class="header-logo"', '<a href="/%s/" class="header-logo"' % code, doc, count=1)
         doc = doc.replace('data-dados="/assets/viagens/destaques/pt.json"', 'data-dados="/assets/viagens/destaques/%s.json"' % code)
         os.makedirs(os.path.join(ROOT, code), exist_ok=True)
         with open(os.path.join(ROOT, code, 'index.html'), 'w', encoding='utf-8', newline='\n') as fh:
