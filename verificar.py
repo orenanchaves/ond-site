@@ -197,10 +197,27 @@ def ck_idioma_links(pgs, erro, aviso):
                 erro('idioma-links', '%s: %s existe em /%s/ e nao foi apontado para la' % (rel, href, pasta))
 
 
+# paginas que existem so em portugues e nao devem ser linkadas das versoes de idioma
+SO_EM_PT = ('/excursoes/', '/lua-de-mel/')
+
+def ck_idioma_sem_pt(pgs, erro, aviso):
+    """Versao de idioma nao oferece pagina que existe so em portugues. Decisao do Renan
+    em 07/12/2026: excursoes e lua de mel nao entram nos idiomas."""
+    for rel in pgs:
+        pasta = rel.split('/')[0]
+        if pasta not in PASTAS_IDIOMA:
+            continue
+        html = ler(rel)
+        for alvo in SO_EM_PT:
+            if 'href="%s"' % alvo in html:
+                erro('idioma-sem-pt', '%s: linka %s, que existe so em portugues' % (rel, alvo))
+
+
 BLOCOS = {
     'links': ck_links, 'emoji': ck_emoji, 'travessao': ck_travessao,
     'noindex': ck_noindex, 'sitemap': ck_sitemap, 'meta': ck_meta, 'idioma': ck_idioma,
     'idioma-links': ck_idioma_links,
+    'idioma-sem-pt': ck_idioma_sem_pt,
 }
 
 

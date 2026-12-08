@@ -91,6 +91,11 @@ def main():
         # o blog só existe em português: tira o Blog do menu
         doc = re.sub(r'\s*<li><a href="/blog\.html">[^<]*</a></li>', '', doc, count=1)
         doc = re.sub(r'\s*<a href="/blog\.html" onclick="closeMenu\(\)">[^<]*</a>', '', doc, count=1)
+        # excursões e lua de mel também só existem em português
+        doc = re.sub(r'\s*<li><a href="/(?:excursoes|lua-de-mel)/"[^>]*>[^<]*</a></li>', '', doc)
+        doc = re.sub(r'\s*<a href="/(?:excursoes|lua-de-mel)/" onclick="closeMenu\(\)">[^<]*</a>', '', doc)
+        doc = re.sub(r'\s*<a class="vo-esp" href="/(?:excursoes|lua-de-mel)/"[^>]*>[^<]*</a>', '', doc)
+        doc = re.sub(r'\s*<div class="footer-col">\s*<h3>[^<]*</h3>\s*<ul>\s*</ul>\s*</div>', '', doc)
         doc = absolutiza(doc)
         doc = re.sub(r'href="/viagens/(?!quando-viajar/)', 'href="/%s/viagens/' % code, doc)
         # o que ja existe traduzido aponta para a versao do idioma, senao o menu

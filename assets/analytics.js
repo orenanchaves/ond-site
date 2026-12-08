@@ -77,14 +77,28 @@
   + '@media(max-width:520px){.ond-ck{flex-direction:column;align-items:stretch}.ond-ck-btns{justify-content:flex-end}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
+  // o aviso fala o idioma da pagina; sem isso o visitante de /en/ via o texto em pt
+  var CK = {
+    pt: {t:'Usamos cookies pra entender como o site é usado e melhorar sua experiência. Você decide. <b>Sem cookies de análise até você aceitar.</b>',
+         n:'Só o essencial', y:'Aceitar', a:'Aviso de cookies'},
+    en: {t:'We use cookies to understand how the site is used and to improve your experience. You decide. <b>No analytics cookies until you accept.</b>',
+         n:'Essential only', y:'Accept', a:'Cookie notice'},
+    es: {t:'Usamos cookies para entender cómo se usa el sitio y mejorar tu experiencia. Tú decides. <b>Sin cookies de análisis hasta que aceptes.</b>',
+         n:'Solo lo esencial', y:'Aceptar', a:'Aviso de cookies'},
+    fr: {t:'Nous utilisons des cookies pour comprendre comment le site est utilisé et améliorer votre expérience. Vous décidez. <b>Aucun cookie d’analyse avant votre accord.</b>',
+         n:'Essentiels uniquement', y:'Accepter', a:'Avis relatif aux cookies'},
+    it: {t:'Usiamo i cookie per capire come viene usato il sito e migliorare la tua esperienza. Decidi tu. <b>Nessun cookie di analisi finché non accetti.</b>',
+         n:'Solo essenziali', y:'Accetta', a:'Avviso sui cookie'}
+  };
+  var ck = CK[(document.documentElement.lang || 'pt').slice(0,2).toLowerCase()] || CK.pt;
+
   var el = document.createElement('div');
-  el.className = 'ond-ck'; el.setAttribute('role','dialog'); el.setAttribute('aria-label','Aviso de cookies');
+  el.className = 'ond-ck'; el.setAttribute('role','dialog'); el.setAttribute('aria-label', ck.a);
   el.innerHTML = ''
-    + '<div class="ond-ck-txt">Usamos cookies pra entender como o site é usado e melhorar sua experiência. '
-    + 'Você decide. <b>Sem cookies de análise até você aceitar.</b></div>'
+    + '<div class="ond-ck-txt">' + ck.t + '</div>'
     + '<div class="ond-ck-btns">'
-    + '<button class="ond-ck-btn ond-ck-no" type="button">Só o essencial</button>'
-    + '<button class="ond-ck-btn ond-ck-yes" type="button">Aceitar</button>'
+    + '<button class="ond-ck-btn ond-ck-no" type="button">' + ck.n + '</button>'
+    + '<button class="ond-ck-btn ond-ck-yes" type="button">' + ck.y + '</button>'
     + '</div>';
   document.body.appendChild(el);
   setTimeout(function(){ el.classList.add('on'); }, 40);
