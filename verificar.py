@@ -169,9 +169,55 @@ def ck_idioma(pgs, erro, aviso):
             erro('idioma', '%s: lang="%s", esperado "%s"' % (rel, m.group(1), esperado))
 
 
+PASTAS_IDIOMA = ('en', 'es', 'fr', 'it')
+
+
+def ck_idioma_links(pgs, erro, aviso):
+    """Pagina de idioma nao devolve o visitante para o portugues quando a versao
+    traduzida existe. O que ainda nao tem traducao (blog, excursoes, lua de mel,
+    busca) passa, porque nao ha para onde apontar."""
+    for rel in pgs:
+        pasta = rel.split('/')[0]
+        if pasta not in PASTAS_IDIOMA:
+            continue
+        html = re.sub(r'(?is)<(script|style)[^>]*>.*?</\1>', ' ', ler(rel))
+        # o seletor de idioma aponta para os outros idiomas de proposito
+        html = re.sub(r'(?is)<ul class="langsel-menu">.*?</ul>', ' ', html)
+        html = re.sub(r'(?is)<div class="mobile-lang">.*?</div>', ' ', html)
+        for href in sorted(set(re.findall(r'(?i)href="(/[^"]*)"', html))):
+            partes = href.split('/')
+            if len(partes) > 1 and partes[1] in PASTAS_IDIOMA:
+                continue
+            if re.search(r'(?i)\.(css|js|png|jpe?g|svg|webp|ico|xml|txt|pdf|json)$', href):
+                continue
+            alvo = href.split('#')[0].split('?')[0].lstrip('/')
+            if alvo == '' or alvo.endswith('/'):
+                alvo += 'index.html'
+            if os.path.exists(os.path.join(ROOT, pasta, alvo)):
+                erro('idioma-links', '%s: %s existe em /%s/ e nao foi apontado para la' % (rel, href, pasta))
+
+
+# paginas que existem so em portugues e nao devem ser linkadas das versoes de idioma
+SO_EM_PT = ('/excursoes/', '/lua-de-mel/')
+
+def ck_idioma_sem_pt(pgs, erro, aviso):
+    """Versao de idioma nao oferece pagina que existe so em portugues. Decisao do Renan
+    em 07/12/2026: excursoes e lua de mel nao entram nos idiomas."""
+    for rel in pgs:
+        pasta = rel.split('/')[0]
+        if pasta not in PASTAS_IDIOMA:
+            continue
+        html = ler(rel)
+        for alvo in SO_EM_PT:
+            if 'href="%s"' % alvo in html:
+                erro('idioma-sem-pt', '%s: linka %s, que existe so em portugues' % (rel, alvo))
+
+
 BLOCOS = {
     'links': ck_links, 'emoji': ck_emoji, 'travessao': ck_travessao,
     'noindex': ck_noindex, 'sitemap': ck_sitemap, 'meta': ck_meta, 'idioma': ck_idioma,
+    'idioma-links': ck_idioma_links,
+    'idioma-sem-pt': ck_idioma_sem_pt,
 }
 
 
