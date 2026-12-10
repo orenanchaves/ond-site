@@ -1,0 +1,16 @@
+{
+ "rovaniemi": {
+  "title": "Santa Land Rovaniemi Arctic Circle2",
+  "author": "Tom Corser",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Land_Rovaniemi_Arctic_Circle2.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ }
+}

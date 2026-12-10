@@ -389,7 +389,7 @@ def relacionados(d, ps):
     return [(s, t) for s, t in ps if termo.split()[0] in (s + ' ' + t.lower())][:3]
 
 
-def pagina(d, idioma, T, cab, rod, rel, outros, css):
+def pagina(d, idioma, T, cab, rod, rel, outros, css, creditos):
     cfg = IDIOMAS[idioma]
     e = html.escape
     pasta = cfg['pasta']
@@ -413,6 +413,15 @@ def pagina(d, idioma, T, cab, rod, rel, outros, css):
         posts_html = ('<h2>Para ler antes de ir</h2><ul class="dp-posts">'
                       + ''.join('<li><a href="/blog/%s/">%s</a></li>' % (s, e(t)) for s, t in rel) + '</ul>')
     fonte = '<source srcset="%s" type="image/webp">' % webp if webp else ''
+    credito = ''
+    dados_credito = creditos.get(d['slug'])
+    if dados_credito:
+        texto_credito = dados_credito.get('texto', {}).get(idioma)
+        if texto_credito:
+            titulo_fonte = '<a href="%s" target="_blank" rel="noopener">%s</a>' % (e(dados_credito['source_url']), e(dados_credito['title']))
+            texto_credito = texto_credito.format(titulo=titulo_fonte, autor=e(dados_credito['author']))
+            credito = ('<figcaption class="dp-credito">%s <a href="%s" target="_blank" rel="license noopener">%s</a></figcaption>'
+                       % (texto_credito, e(dados_credito['license_url']), e(dados_credito['license'])))
     ld = {
         '@context': 'https://schema.org', '@type': 'TouristDestination', 'name': d['title'], 'url': url,
         'description': d['description'], 'image': foto_abs, 'inLanguage': cfg['html'],
@@ -471,7 +480,7 @@ def pagina(d, idioma, T, cab, rod, rel, outros, css):
 <main class="dp" id="conteudo">
   <div class="dp-in">
     <nav class="dp-bc" aria-label="{e(T['voceEsta'][idioma])}"><a href="/{pasta}">{e(T['inicio'][idioma])}</a> / <a href="/{pasta}viagens/">{e(T['viagens'][idioma])}</a> / {e(d['title'])}</nav>
-    <div class="dp-capa"><picture>{fonte}<img src="{src}" alt="{e(d.get('imageAlt') or d['title'])}" width="1200" height="514" fetchpriority="high"></picture></div>
+    <figure class="dp-figura"><div class="dp-capa"><picture>{fonte}<img src="{src}" alt="{e(d.get('imageAlt') or d['title'])}" width="1200" height="514" fetchpriority="high"></picture></div>{credito}</figure>
     <h1>{e(d['headline'])}</h1>
     <div class="dp-sob">{e(T['precoSob'][idioma])}</div>
     <p class="dp-lead">{e(d['description'])}</p>
@@ -507,6 +516,7 @@ CSS = """<style id="dest-css">
 .dp-bc a{color:var(--muted);text-decoration:none}.dp-bc a:hover{color:var(--text)}
 .dp-capa{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:21/9;background:var(--surface)}
 .dp-capa img{width:100%;height:100%;object-fit:cover;display:block}
+.dp-figura{margin:0}.dp-credito{margin-top:6px;color:var(--muted);font-size:.75rem;line-height:1.4}.dp-credito a{color:inherit;text-underline-offset:2px}
 .dp h1{font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.05;letter-spacing:-.03em;margin:26px 0 6px}
 .dp-sob{color:var(--muted);font-weight:700;font-size:.95rem}
 .dp-lead{font-size:1.12rem;line-height:1.65;color:var(--muted);max-width:60ch;margin-top:16px}
@@ -564,6 +574,7 @@ def atualiza_sitemap(slugs):
 def main():
     api = api_base()
     T = json.loads(ler('i18n/vitrine-textos.json'))
+    creditos = json.loads(ler('assets/viagens/cadastro/creditos.json'))
     i18n = carrega_i18n_home()
     dicionario = i18n.carrega()
     dicionario.pop('__whatsapp__', None)
@@ -593,7 +604,7 @@ def main():
             outros = ''.join('<li><a href="/%sviagens/%s/">%s</a></li>' % (cfg['pasta'], v['slug'], html.escape(v['title']))
                              for v in vizinhos)
             rel = relacionados(d, ps) if idioma == 'pt' else []
-            grava('%sviagens/%s/index.html' % (cfg['pasta'], d['slug']), pagina(d, idioma, T, cab, rod, rel, outros, CSS))
+            grava('%sviagens/%s/index.html' % (cfg['pasta'], d['slug']), pagina(d, idioma, T, cab, rod, rel, outros, CSS, creditos))
             paginas += 1
         print('%s: catálogo e %d páginas de destino, vindos de %s' % (idioma, len(ds), api))
     print('%d páginas de destino no total' % paginas)
