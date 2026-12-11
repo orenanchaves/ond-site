@@ -195,6 +195,20 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "atibaia": {
+  "title": "Monumento Natural Estadual da Pedra Grande - Alvaro Menezes (7)",
+  "author": "Picturesartbr",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Monumento_Natural_Estadual_da_Pedra_Grande_-_Alvaro_Menezes_(7).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "atlanta": {
   "title": "Atlanta cityscape",
   "author": "Paul Brennan",
@@ -227,6 +241,20 @@
   "title": "Balneário Camboriú from Unipraias Park 2023-04-02",
   "author": "Trustable",
   "source_url": "https://commons.wikimedia.org/wiki/File:Balneário_Camboriú_from_Unipraias_Park_2023-04-02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "bangkok": {
+  "title": "เจดีย์ประธานทรงปรางค์วัดอรุณ2",
+  "author": "Mastertongapollo",
+  "source_url": "https://commons.wikimedia.org/wiki/File:เจดีย์ประธานทรงปรางค์วัดอรุณ2.jpg",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "texto": {
@@ -285,6 +313,20 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Mercado_Ver-o-Peso_de_Belém_do_Pará.jpg",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "belem-palestina": {
+  "title": "Church of the Nativity, 2019 (01)",
+  "author": "Bahnfrend",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity,_2019_(01).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "texto": {
    "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
    "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
@@ -381,6 +423,20 @@
   "title": "Piazza Maggiore Bologna DSCN9588",
   "author": "Lorenzo Gaudenzi",
   "source_url": "https://commons.wikimedia.org/wiki/File:Piazza_Maggiore_Bologna_DSCN9588.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "bordeaux": {
+  "title": "Bordeaux place de la Bourse",
+  "author": "Slywire",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bordeaux_place_de_la_Bourse.jpg",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "texto": {
@@ -517,6 +573,20 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "budva": {
+  "title": "Budva (26871774051)",
+  "author": "Nick Savchenko",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Budva_(26871774051).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "buzios": {
   "title": "Praia da Ferradura com botes de pesca",
   "author": "Alberto1939",
@@ -537,6 +607,20 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Cabo_San_Lucas_bay.jpg",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "cabreuva": {
+  "title": "Cabreúva-SP",
+  "author": "Danilo Biazin",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cabreúva-SP.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "texto": {
    "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
    "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
@@ -675,6 +759,20 @@
   "title": "MoroccoChefchaouen fromhill1",
   "author": "Csörföly D",
   "source_url": "https://commons.wikimedia.org/wiki/File:MoroccoChefchaouen_fromhill1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "chiang-mai": {
+  "title": "Wat Phra That Doi Suthep - Chiang Mai",
+  "author": "JJ Harrison",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep_-_Chiang_Mai.jpg",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "texto": {
@@ -1623,6 +1721,34 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "jerusalem": {
+  "title": "Jerusalem-2013(2)-View of the Dome of the Rock & Temple Mount 02",
+  "author": "Godot13",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-View_of_the_Dome_of_the_Rock_&_Temple_Mount_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "joao-pessoa": {
+  "title": "Waterfront panoramic of João Pessoa (PB)",
+  "author": "Marcos Elias de Oliveira Júnior",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Waterfront_panoramic_of_João_Pessoa_(PB).jpg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "joaquim-gomes": {
   "title": "1ª Feira Da Reforma Agrária em Joaquim Gomes em Alagoas. 2023 (53458274775)",
   "author": "Movimento dos Trabalhadores Rurais Sem Terra Alagoas",
@@ -1679,12 +1805,54 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "jundiai": {
+  "title": "Jundiaí2015",
+  "author": "Daniel Pavan e Silva",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jundiaí2015.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "key-west": {
+  "title": "Key West, Florida by Planet Labs",
+  "author": "Planet Labs, Inc.",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Key_West,_Florida_by_Planet_Labs.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "kiruna": {
   "title": "Kiruna from Tuolluvaara September 2017 01",
   "author": "Arild Vågen",
   "source_url": "https://commons.wikimedia.org/wiki/File:Kiruna_from_Tuolluvaara_September_2017_01.jpg",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "kotor": {
+  "title": "20090719 Crkva Gospa od Zdravlja Kotor Bay Montenegro",
+  "author": "Ggia",
+  "source_url": "https://commons.wikimedia.org/wiki/File:20090719_Crkva_Gospa_od_Zdravlja_Kotor_Bay_Montenegro.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "texto": {
    "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
    "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
@@ -1749,6 +1917,20 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "lima": {
+  "title": "2013-02-18 Miraflores District, Lima, Peru",
+  "author": "Shinji",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2013-02-18_Miraflores_District,_Lima,_Peru.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "liubliana": {
   "title": "View on Ljubljana from Nebotičnik Tower (38458386985)",
   "author": "Marcel Haring from Tirol, Austria",
@@ -1769,6 +1951,20 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Pier_Head,_Liverpool_-_geograph.org.uk_-_3059094.jpg",
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "llanquihue": {
+  "title": "Lago Llanquihue y volcán Osorno, 2019",
+  "author": "Draceane",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lago_Llanquihue_y_volcán_Osorno,_2019.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "texto": {
    "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
    "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
@@ -2155,6 +2351,20 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "nazare": {
+  "title": "Nazareth Panorama Dafna Tal IMOT (14532097313)",
+  "author": "Dafna Tal, Israel Ministry of Tourism",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nazareth_Panorama_Dafna_Tal_IMOT_(14532097313).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "neuquen": {
   "title": "20-Ciudad de Neuquen",
   "author": "miroab",
@@ -2351,6 +2561,20 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "penha": {
+  "title": "Castelo das Nações no Beto Carrero World, Penha SC",
+  "author": "HVL",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Castelo_das_Nações_no_Beto_Carrero_World,_Penha_SC.JPG",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "pequim": {
   "title": "Skyline of Beijing CBD from the southeast (20210907094201)",
   "author": "N509FZ",
@@ -2407,12 +2631,40 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "phuket": {
+  "title": "Karon View Point 02",
+  "author": "ADwarf",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Karon_View_Point_02.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "piranhas": {
   "title": "Piranhas - AL com o Rio São Francisco",
   "author": "Fabio Gomes",
   "source_url": "https://commons.wikimedia.org/wiki/File:Piranhas_-_AL_com_o_Rio_São_Francisco.jpg",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "piriapolis": {
+  "title": "Piriápolisgeneral",
+  "author": "CITY MVD",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Piriápolisgeneral.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
   "texto": {
    "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
    "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
@@ -2679,6 +2931,20 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Puerto_Natales,_Chile_(10533764995).jpg",
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "puerto-vallarta": {
+  "title": "Collage Puerto Vallarta",
+  "author": "Microstar",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Collage_Puerto_Vallarta.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "texto": {
    "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
    "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
@@ -2981,6 +3247,20 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "santo-amaro-do-maranhao": {
+  "title": "Lagoa da Gaivota",
+  "author": "Antonio Azevedo Filho",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lagoa_da_Gaivota.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "santo-antonio-do-pinhal": {
   "title": "Praça do Artesão - Santo Antônio do Pinhal - SP",
   "author": "Denizelucinda",
@@ -3065,6 +3345,20 @@
    "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
   }
  },
+ "sao-jose-de-piranhas": {
+  "title": "At Paraíba 2017 095",
+  "author": "Mike Peel",
+  "source_url": "https://commons.wikimedia.org/wiki/File:At_Paraíba_2017_095.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
  "sao-luis": {
   "title": "São Luís Aérea (cropped)",
   "author": "Lechenet.com",
@@ -3085,6 +3379,20 @@
   "source_url": "https://commons.wikimedia.org/wiki/File:Vista_aérea_de_la_Avenida_Paulista_de_São_Paulo_05.jpg",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "sarande": {
+  "title": "CIty of Saranda Albania 2016",
+  "author": "Gary Bembridge",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CIty_of_Saranda_Albania_2016.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
   "texto": {
    "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
    "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
@@ -3251,6 +3559,20 @@
   "title": "Tampere from Pyynikki in Winter",
   "author": "Seronline from Dublin, Ireland",
   "source_url": "https://commons.wikimedia.org/wiki/File:Tampere_from_Pyynikki_in_Winter.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "texto": {
+   "pt": "Foto “{titulo}”, de {autor}, via Wikimedia Commons. Recortada e convertida para WebP. Licença",
+   "en": "Photo “{titulo}” by {autor}, via Wikimedia Commons. Cropped and converted to WebP. Licensed under",
+   "es": "Foto “{titulo}”, de {autor}, vía Wikimedia Commons. Recortada y convertida a WebP. Licencia",
+   "fr": "Photo « {titulo} », par {autor}, via Wikimedia Commons. Recadrée et convertie en WebP. Sous licence",
+   "it": "Foto “{titulo}” di {autor}, via Wikimedia Commons. Ritagliata e convertita in WebP. Licenza"
+  }
+ },
+ "tiberiades": {
+  "title": "TIBERIAS - GALILEE (7723477802)",
+  "author": "Israel Ministry of Tourism",
+  "source_url": "https://commons.wikimedia.org/wiki/File:TIBERIAS_-_GALILEE_(7723477802).jpg",
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
   "texto": {
