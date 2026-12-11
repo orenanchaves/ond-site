@@ -91,6 +91,15 @@ acima e diz qual script e qual fonte usar. Se ele atrapalhar, a lista está no t
 - Tudo em português do Brasil.
 - **Sem emoji** em nenhuma página. Ícone é SVG monocromático.
 - **Sem travessão.** Nada de `—` em título, texto, post ou relatório. Reescrever a frase.
+- **Imagem de terceiros só com licença conferida e crédito na página.** Foto do Wikimedia Commons,
+  Flickr ou qualquer acervo Creative Commons entra com autor, licença e link da origem, e o crédito
+  aparece na página onde ela é exibida, em todos os idiomas. Nas licenças CC 3.0 e anteriores, o uso
+  sem crédito encerra a licença na hora, e há empresas que cobram o período sem crédito mesmo depois
+  da correção (caso da 79 Pixels em 12/2026: US$450 pela foto de Rovaniemi). Preferir, nesta ordem:
+  foto própria; domínio público (CC0, PD); Unsplash ou Pexels; e só então CC BY ou BY-SA, com o
+  crédito. Foto do catálogo de destinos leva o crédito em `assets/viagens/cadastro/creditos.json`;
+  capa de blog e de proposta, na própria página. Nunca usar imagem achada em busca sem conferir a
+  licença.
 - Nada inventado: preço, métrica e citação precisam de fonte, e faixa de mercado vai com a data
   da pesquisa.
 
