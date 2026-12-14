@@ -4,18 +4,16 @@
 (function(){
   if(window.__ondCotar) return; window.__ondCotar = true;
   var NUM = '5511943615412', NUM_CATALOGO = '5511910214133';
-  /* Quem atende: um lugar só para o texto e para os dois números. Usado no briefing,
+  /* Quem atende: um lugar só para o texto e para o número. Usado no briefing,
      no convite de ofertas e em qualquer [data-ond-quem] da página. */
   var QUEM_ATENDE = '<div class="brf-quem"><span class="brf-quem-fotos">'
     + '<img src="/assets/equipe/renan-rodrigues.jpg" alt="Renan Rodrigues" loading="lazy" width="38" height="38">'
-    + '<img src="/assets/equipe/renan-chaves.jpg" alt="Renan Chaves" loading="lazy" width="38" height="38">'
-    + '</span><p>Quem vai te atender somos nós dois, não é robô. A cotação chega no seu WhatsApp '
-    + 'por um destes números: <b>(11) 94361-5412</b> ou <b>(11) 95335-3347</b>.</p></div>';
+    + '</span><p>Quem vai te atender sou eu, não é robô. A cotação chega no seu WhatsApp '
+    + 'pelo <b>(11) 94361-5412</b>.</p></div>';
   var CSS_QUEM = ''
     + '.brf-quem{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px;border:1px solid var(--border,#2a2a3a);border-radius:14px}'
     + '.brf-quem-fotos{flex:0 0 auto;display:flex}'
     + '.brf-quem-fotos img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--card,#16161f)}'
-    + '.brf-quem-fotos img+img{margin-left:-12px}'
     + '.brf-quem p{font-size:.78rem;line-height:1.45;color:var(--muted,#9a97b5)}'
     + '.brf-quem b{color:var(--text,#f0eeff)}';
   var cssQuemNoAr = false;

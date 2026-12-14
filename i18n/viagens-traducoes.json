@@ -197,12 +197,6 @@
   "fr": "OND est-elle une agence de voyages ?",
   "it": "OND è un'agenzia di viaggi?"
  },
- "O WhatsApp do OND é o (11) 91021-4133. Você também pode falar direto com os fundadores: Renan Rodrigues, no (11) 94361-5412, e Renan Chaves, no (11) 95335-3347. Fora desses, desconfie de quem usar o nome OND.": {
-  "en": "OND's WhatsApp number is (11) 91021-4133. You can also speak directly with the founders: Renan Rodrigues, at (11) 94361-5412, and Renan Chaves, at (11) 95335-3347. Outside of these numbers, be wary of anyone using the name OND.",
-  "es": "El número de WhatsApp de OND es (11) 91021-4133. También puedes comunicarte directamente con los fundadores: Renan Rodrigues, al (11) 94361-5412, y Renan Chaves, al (11) 95335-3347. Fuera de estos números, ten cuidado con cualquiera que use el nombre OND.",
-  "fr": "Le numéro WhatsApp d'OND est le (11) 91021-4133. Vous pouvez également contacter directement les fondateurs : Renan Rodrigues, au (11) 94361-5412, et Renan Chaves, au (11) 95335-3347. En dehors de ces numéros, méfiez-vous de toute personne utilisant le nom OND.",
-  "it": "Il numero WhatsApp di OND è (11) 91021-4133. Puoi anche parlare direttamente con i fondatori: Renan Rodrigues, al (11) 94361-5412, e Renan Chaves, al (11) 95335-3347. Al di fuori di questi numeri, fai attenzione a chiunque utilizzi il nome OND."
- },
  "O preço é sob consulta. Cada viagem é cotada com as suas datas, a cidade de saída e o número de pessoas, e a gente envia a cotação com as formas de pagamento pelo WhatsApp.": {
   "en": "The price is available upon request. Each trip is quoted based on its dates, departure city, and number of people, and we send the quote with payment options via WhatsApp.",
   "es": "El precio está disponible bajo petición. Cada viaje se presupuesta en función de las fechas, la ciudad de salida y el número de personas, y enviamos el presupuesto con las opciones de pago a través de WhatsApp.",
@@ -574,12 +568,6 @@
   "es": "Porto de Galinhas",
   "fr": "Porto de Galinhas",
   "it": "Porto de Galinhas"
- },
- "Renan Chaves": {
-  "en": "Renan Chaves",
-  "es": "Renan Chaves",
-  "fr": "Renan Chaves",
-  "it": "Renan Chaves"
  },
  "Renan Rodrigues": {
   "en": "Renan Rodrigues",
@@ -1229,10 +1217,22 @@
   "fr": "Prochain point saillant",
   "it": "Prossimo punto saliente"
  },
- "O WhatsApp do OND é o (11) 91021-4133. Você também pode falar direto com os sócios: Renan Rodrigues, no (11) 94361-5412, e Renan Chaves, no (11) 95335-3347.": {
-  "en": "OND's WhatsApp number is (11) 91021-4133. You can also speak directly with the partners: Renan Rodrigues, at (11) 94361-5412, and Renan Chaves, at (11) 95335-3347.",
-  "es": "El número de WhatsApp de OND es (11) 91021-4133. También puedes comunicarte directamente con los socios: Renan Rodrigues, al (11) 94361-5412, y Renan Chaves, al (11) 95335-3347.",
-  "fr": "Le numéro WhatsApp d'OND est le (11) 91021-4133. Vous pouvez également contacter directement les associés : Renan Rodrigues, au (11) 94361-5412, et Renan Chaves, au (11) 95335-3347.",
-  "it": "Il numero WhatsApp di OND è (11) 91021-4133. Puoi anche parlare direttamente con i soci: Renan Rodrigues, al (11) 94361-5412, e Renan Chaves, al (11) 95335-3347."
+ "Se preferir, fale direto comigo pelo WhatsApp, no botão ao lado da foto.": {
+  "en": "If you prefer, talk to me directly on WhatsApp, using the button next to the photo.",
+  "es": "Si lo prefieres, habla directamente conmigo por WhatsApp, en el botón al lado de la foto.",
+  "fr": "Si vous préférez, parlez-moi directement sur WhatsApp, avec le bouton à côté de la photo.",
+  "it": "Se preferisci, parla direttamente con me su WhatsApp, con il pulsante accanto alla foto."
+ },
+ "(11) 91021-4133, ou direto com o Renan Rodrigues.": {
+  "en": "+55 11 91021-4133, or directly with Renan Rodrigues.",
+  "es": "+55 11 91021-4133, o directamente con Renan Rodrigues.",
+  "fr": "+55 11 91021-4133, ou directement avec Renan Rodrigues.",
+  "it": "+55 11 91021-4133, o direttamente con Renan Rodrigues."
+ },
+ "O WhatsApp do OND é o (11) 91021-4133. Você também pode falar direto com o Renan Rodrigues, sócio do OND, no (11) 94361-5412.": {
+  "en": "OND's WhatsApp number is (11) 91021-4133. You can also speak directly with Renan Rodrigues, partner at OND, at (11) 94361-5412.",
+  "es": "El número de WhatsApp de OND es (11) 91021-4133. También puedes comunicarte directamente con Renan Rodrigues, socio de OND, al (11) 94361-5412.",
+  "fr": "Le numéro WhatsApp d'OND est le (11) 91021-4133. Vous pouvez aussi contacter directement Renan Rodrigues, associé d'OND, au (11) 94361-5412.",
+  "it": "Il numero WhatsApp di OND è (11) 91021-4133. Puoi anche parlare direttamente con Renan Rodrigues, socio di OND, al (11) 94361-5412."
  }
 }
