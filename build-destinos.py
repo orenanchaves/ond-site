@@ -25,7 +25,7 @@ import os, re, sys, json, html, importlib.util, urllib.request, urllib.parse
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://ondviajar.com.br'
-WA_VENDA = '5511910214133'
+WA_VENDA = '5511943615412'
 WA_PAGINA = '5511943615412'
 API_PADRAO = 'https://ond.agamatec.com'
 
