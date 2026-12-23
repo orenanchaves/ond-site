@@ -3,7 +3,7 @@
    WhatsApp oficial (11) 94361-5412. Incluir com <script src="/assets/cotar.js" defer></script>. */
 (function(){
   if(window.__ondCotar) return; window.__ondCotar = true;
-  var NUM = '5511943615412', NUM_CATALOGO = '5511910214133';
+  var NUM = '5511943615412', NUM_CATALOGO = '5511943615412';
   /* Quem atende: um lugar só para o texto e para o número. Usado no briefing,
      no convite de ofertas e em qualquer [data-ond-quem] da página. */
   var QUEM_ATENDE = '<div class="brf-quem"><span class="brf-quem-fotos">'
